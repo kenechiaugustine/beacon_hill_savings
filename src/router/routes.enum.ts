@@ -8,6 +8,7 @@ export const ROUTES = {
     LOGIN: '/app/login',
     REGISTER: '/app/register',
     DASHBOARD: '/app/dashboard',
+    TRANSACTIONS: '/app/transactions',
 
     //   Admin routes   
     ADMIN_LOGIN: '/admin/login',
