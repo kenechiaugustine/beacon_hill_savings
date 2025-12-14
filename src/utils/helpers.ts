@@ -22,10 +22,4 @@ export const clearTokenItem = async (key: StorageKey): Promise<void> => {
 export const TOKEN_KEY = {
   AUTH_TOKEN: 'authToken',
   REFRESH_TOKEN: 'refreshToken',
-  CONSENT_KEY: 'hasConsent',
-  PERMISSION_TOKEN: 'permissionToken',
-  REACTIVATE_TOKEN: 'reactivateToken',
-  FCM_TOKEN: 'fcmToken',
-  ACTIVITIES_CACHE: 'activitiesCache',
-  POSTS_CACHE: 'postsCache',
 } as const;
